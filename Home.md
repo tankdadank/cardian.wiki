@@ -6,28 +6,29 @@ Welcome to the Cardian game wiki. This documentation covers all available games,
 
 ### Shipped Games (Available in all modes)
 
-- [Blackjack](blackjack.md) - Classic dealer game with Debt variant
-- [Poker](poker.md) - Texas Hold'em with Pressure variant
-- [Pyramid](pyramid.md) - Multiplayer solitaire card matching
+- [Blackjack](Blackjack) - Classic dealer game with Debt variant
+- [Poker](Poker) - Texas Hold'em with Pressure variant
+- [Pyramid](Pyramid) - Multiplayer solitaire card matching
 
 ### Experimental Games (Patreon Only)
 
 These games require the Patreon role and are only available in Casual and Custom modes.
 
-- [Gin Rummy](rummy.md) - 2-player card melding game
-- [Mao](mao.md) - Card shedding with explicit rule triggers
+- [Rummy](Rummy) - 2-player card melding game
+- [Mao](Mao) - Card shedding with explicit rule triggers
 
 ## Modes
 
 ### Casual
 - No stakes, no ratings
-- All games and variants available
-- AI personalities available
+- All games and variants available (experimental requires Patreon)
+- AI personalities available where supported
 
 ### Ranked
 - Affects your rating
 - Monthly seasons with resets
 - Only shipped games with stable variants
+- No experimental content
 - No AI opponent selection
 
 ### Custom
@@ -43,7 +44,6 @@ These games require the Patreon role and are only available in Casual and Custom
 
 ## Quick Links
 
-- [Adding New Games](../docs/README.md#adding-games)
-- [Variant System](variants.md)
-- [Modifier Reference](modifiers.md)
-
+- [Variant System](Variants)
+- [Custom Games](Custom-Games)
+- [Modifier Reference](Modifiers)
