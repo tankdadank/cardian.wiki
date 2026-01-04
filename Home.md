@@ -46,4 +46,3 @@ These games require the Patreon role and are only available in Casual and Custom
 
 - [Variant System](Variants)
 - [Custom Games](Custom-Games)
-- [Modifier Reference](Modifiers)
