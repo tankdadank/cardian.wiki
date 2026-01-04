@@ -59,11 +59,9 @@ All special cards active (A, 2, 7, 8, J, Q)
 
 ### Simple
 Only 2 (Draw Two) and J (Wild) are special
-Good for beginners
 
 ### Chaos
 Start with 10 cards instead of 7
-Longer, more chaotic games
 
 ## Custom Mode
 
